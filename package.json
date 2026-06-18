@@ -15,10 +15,10 @@
     "node": "0.6.x"
   },
   "dependencies": {
-    "ejs": "0.7.x",
-    "express": "2.5.x",
+    "ejs": "6.0.x",
+    "express": "5.2.x",
     "redis": "0.7.x",
-    "moment": "1.7.x"
+    "moment": "2.30.x"
   },
   "devDependencies": {
     "assert": "0.4.x",
